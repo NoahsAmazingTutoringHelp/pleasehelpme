@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HELP</title>
+    <style>
+        body {
+            background: white;
+        }
+        .text {
+            font-size: 24px;
+            color: black;
+            line-height: 1.5;
+        }
+        .logo-inline {
+            display: inline-block;
+            background: #ffffff;
+            padding: 5px;
+            border-radius: 4px;
+            margin: 0 5px;
+            vertical-align: middle;
+        }
+        .logo-inline img {
+            height: 40px;
+            display: block;
+        }
+        .bg-gif {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            opacity: 0.8;
+            z-index: 1;
+            pointer-events: none;
+            width: 300px;
+            height: 300px;
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-gif">
+        <img src="https://raw.githubusercontent.com/NoahsAmazingTutoringHelp/reimagined-octo-winner/refs/heads/main/pictures/placeholder.gif" alt="">
+    </div>
+
+    <div class="text">
+        Hello you are most likely here because you want to contact me about 
+        <span class="logo-inline">
+            <img src="https://raw.githubusercontent.com/NoahsAmazingTutoringHelp/Noahs-Calculus-Tutor/refs/heads/master/images/fuckEVERYONE.png" alt="Logo">
+        </span>
+        , then the best way to get to me is through discord. If you made it this far i just made this because i was bored.<br><br>
+        lmao.
+
+        <br><br>discord.gg/pCGQ8vrKza
+    </div>
+
+    <script>
+        const messages = [
+            "HELP", "SOS", "PLEASE", "HELP ME", "SOS SOS", "HELP HELP",
+            "EMERGENCY", "MAYDAY", "DISTRESS", "URGENT", "ALERT", "PANIC",
+            "SAVE ME", "RESCUE", "DANGER", "CRITICAL", "TRAPPED", "STUCK",
+            "I NEED HELP", "SEND HELP", "ASSISTANCE", "CODE RED", "!!!",
+            "AAAAAA", "HHHHHH", "HELP NOW", "IMMEDIATE", "DESPERATE"
+        ];
+        
+        function changeTitle() {
+            const randomMessage = messages[Math.floor(Math.random() * messages.length)];
+            document.title = randomMessage;
+            
+            requestAnimationFrame(changeTitle);
+        }
+        
+        changeTitle();
+    </script>
+</body>
+</html>
